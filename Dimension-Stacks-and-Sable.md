@@ -9,7 +9,7 @@ Sable's air pressure varies from 1.5 to 0 across a dimension. In the last 40 blo
 Naturally, this causes issues for dimension stacks. Ships are largely unable to fly up through, at least without significant momentum.
 
 ### The solution is to make a datapack.
-For example, `data/<ns>/dimension_physics/nether.json`:
+For example, `data/<your datapack name>/dimension_physics/nether.json`:
 ```
 {
   "dimension": "minecraft:the_nether",
