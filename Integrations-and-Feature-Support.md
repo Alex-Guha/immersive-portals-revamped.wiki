@@ -28,6 +28,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 ### Other Mods
 - Sodium
 - Iris & Shaders
+- Colorwheel, Flywheel, and Veil
 - Pym/Pocket Sized
 - Create: Teleporters
 - Let It Walk
@@ -35,6 +36,35 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Create Sable Dynamic Lights
 - Separate Sable Render Distance (SSRD)
 - Vista
+- Create: Pipes 'n Physics
+- Create: Cosmonautics
+- Drive By Wire
+- Sable Player Ragdoll
+- Create: Atmospherics
+- Simurail, from their side
+- Aeronautics Camera Sync
+- Pehkui
+- Euphoria Patches
+- EntityCulling
+- Punchy! Moves
+- AsyncParticles
+- BadOptimizations
+
+### No integrations but tested at some point
+- Mekanism
+- Infinite Dimensions
+- Figura
+- Cirrus
+- GLASS Remastered
+- Cobbleloots
+- LittleTiles
+- Create: Coasters Simulated
+- Touys
+- Shadered
+- The Aether
+- Axiom + Sinytra Connector
+- Gadgets & Gizmos
+- Complementary, BSL, and other shaders
 
 ---
 
@@ -70,3 +100,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Create Transferables, and likely any other mod that implements their own pipes and shafts through portals.
 - Stackable planar dimensions
 - Dimensional Threading (doesn't actually parallelize anyways)
+- Sable 64-bit Physics Patch
+- Vista pre-6.0.0
+- FrameFrame
+- Scary Water
