@@ -10,6 +10,8 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Shafts & Rotation/SU
 - Trains
 - Conveyor Belts
+- Drills
+- Saws
 
 ### Create: Aeronautics/Sable
 - Sublevels (duh)
@@ -19,6 +21,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Ropes
 - Docking Connector across portals (sort of)
 - Boreheads
+- Offroad Wheels
 
 ### LoD mods
 - Distant Horizons
@@ -65,6 +68,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Axiom + Sinytra Connector
 - Gadgets & Gizmos
 - Complementary, BSL, and other shaders
+- Sound Physics Remastered
 
 ---
 
@@ -73,11 +77,9 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 ### Create Features
 - Chains?
 - Logistics stuff
-- Drills (reported)
 - Funnel, Tunnel, and Chutes
 
 ### Create: Aeronautics/Sable
-- Wheels (reported)
 - Rope Winches
 - Linked Typewriter during straddle (broader interdimensional redstone issues)
 
