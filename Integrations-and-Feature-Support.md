@@ -102,7 +102,8 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Create Transferables, and likely any other mod that implements their own pipes and shafts through portals.
 - Stackable planar dimensions
 - Dimensional Threading (doesn't actually parallelize anyways)
-- Sable 64-bit Physics Patch
+- Make it Compatible: Sable - Conflicts with this mod for obvious reasons, and violates the license of at least one of the mods it takes code from.
+- Sable 64-bit Physics Patch - Replaces Rapier, which is problematic because so do we
 - Vista pre-6.0.0
 - FrameFrame
 - Scary Water
