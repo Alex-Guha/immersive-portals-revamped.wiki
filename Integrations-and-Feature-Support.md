@@ -30,7 +30,12 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 
 ### Other Mods
 - Sodium
-- Iris & Shaders
+- Iris & Shaders, including but not limited to:
+  - Complementary
+  - BSL
+  - CazToon
+  - I Like Vanilla
+  - Sundial Lite
 - Colorwheel, Flywheel, and Veil
 - Pym/Pocket Sized
 - Create: Teleporters
@@ -67,7 +72,6 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - The Aether
 - Axiom + Sinytra Connector
 - Gadgets & Gizmos
-- Complementary, BSL, and other shaders
 - Sound Physics Remastered
 
 ---
