@@ -12,6 +12,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Conveyor Belts
 - Drills
 - Saws
+- Chain Conveyors and Packages (3.0.0+)
 
 ### Create: Aeronautics/Sable
 - Sublevels (duh)
@@ -29,6 +30,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Voxy + Roxy
 
 ### Other Mods
+- Any pipe (Pipez, Mekanism, etc.) (3.0.0+)
 - Sodium
 - Iris & Shaders, including but not limited to:
   - Complementary
@@ -60,6 +62,8 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - BadOptimizations
 - Living Horizons
 - Living Horizon
+- Gravity Control
+- Nether Remastered (3.0.0+)
 
 ### No integrations but tested at some point
 - Mekanism
@@ -83,18 +87,13 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 ## Not Yet Supported
 
 ### Create Features
-- Chains?
-- Logistics stuff
 - Funnel, Tunnel, and Chutes
 
 ### Create: Aeronautics/Sable
 - Rope Winches
-- Linked Typewriter during straddle (broader interdimensional redstone issues)
+- Linked Typewriter during straddle (broader interdimensional redstone issues while straddling)
 
 ### Other Mods
-- Any pipe (Pipez, Mekanism, etc.)
-- Gravity Control
-- Nether Remastered
 
 ---
 
