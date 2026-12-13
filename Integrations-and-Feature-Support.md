@@ -76,6 +76,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Axiom + Sinytra Connector
 - Gadgets & Gizmos
 - Sound Physics Remastered
+- Simple Clouds
 
 ---
 
