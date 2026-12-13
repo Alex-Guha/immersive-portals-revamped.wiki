@@ -41,6 +41,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Create: Teleporters
 - Let It Walk
 - Shield Generators
+- Sodium Dynamic Lights
 - Create Sable Dynamic Lights
 - Separate Sable Render Distance (SSRD)
 - Vista
@@ -57,6 +58,8 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Punchy! Moves
 - AsyncParticles
 - BadOptimizations
+- Living Horizons
+- Living Horizon
 
 ### No integrations but tested at some point
 - Mekanism
