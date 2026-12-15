@@ -13,6 +13,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Drills
 - Saws
 - Chain Conveyors and Packages (3.0.0+)
+- Chutes (through dimension stacks) (3.0.0+)
 
 ### Create: Aeronautics/Sable
 - Sublevels (duh)
@@ -87,7 +88,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 ## Not Yet Supported
 
 ### Create Features
-- Funnel, Tunnel, and Chutes
+- Funnel
 
 ### Create: Aeronautics/Sable
 - Rope Winches
