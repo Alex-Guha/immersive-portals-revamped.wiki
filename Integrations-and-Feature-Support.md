@@ -3,6 +3,7 @@ Immersive Portals Revamped features integrations for Create and a myriad of othe
 This is split up into three major sections: Supported, Not Yet Supported, and Not Supported. Fairly self-explanatory. 
 
 ## Supported
+- Wireless redstone across portals (3.0.0+)
 
 ### Create Features
 - Elevators
@@ -17,7 +18,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 
 ### Create: Aeronautics/Sable
 - Sublevels (duh)
-- Laser Pointers
+- Laser Pointers, Laser Sensors, and Optical Sensors
 - Swivel Bearing
 - Springs
 - Ropes
@@ -31,7 +32,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Voxy + Roxy
 
 ### Other Mods
-- Any pipe (Pipez, Mekanism, etc.) (3.0.0+)
+- Any pipe (Pipez, Mekanism, etc.), Hoppers/Droppers (3.0.0+)
 - Sodium
 - Iris & Shaders, including but not limited to:
   - Complementary
@@ -39,13 +40,13 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
   - CazToon
   - I Like Vanilla
   - Sundial Lite
-- Colorwheel, Flywheel, and Veil
+- Colorwheel, Flywheel, Veil, Iris & Oculus Flywheel Compat
 - Pym/Pocket Sized
+- Immersive Portal Gun (3.0.1+)
 - Create: Teleporters
 - Let It Walk
 - Shield Generators
-- Sodium Dynamic Lights
-- Create Sable Dynamic Lights
+- Sodium Dynamic Lights, Create Sable Dynamic Lights, LambDynamicLights, Contraption Lights
 - Separate Sable Render Distance (SSRD)
 - Vista
 - Create: Pipes 'n Physics
@@ -64,7 +65,11 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Living Horizons
 - Living Horizon
 - Gravity Control
-- Nether Remastered (3.0.0+)
+- Nether Remastered and any mod that use NeoForge's dimension travel event (3.0.0+)
+- Create: Tracks/Create: Tracks+/Create: Bits 'n' Tracks Community Edition
+- Better FPS - Render
+- Aileron
+- Create Factory Logistics
 
 ### No integrations but tested at some point
 - Mekanism
@@ -82,13 +87,14 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Gadgets & Gizmos
 - Sound Physics Remastered
 - Simple Clouds
+- RenderScale
 
 ---
 
 ## Not Yet Supported
 
 ### Create Features
-- Funnel
+- Funnel?
 
 ### Create: Aeronautics/Sable
 - Rope Winches
@@ -112,6 +118,7 @@ This is split up into three major sections: Supported, Not Yet Supported, and No
 - Dimensional Threading (doesn't actually parallelize anyways)
 - Make it Compatible: Sable - Conflicts with this mod for obvious reasons, and violates the license of at least one of the mods it takes code from.
 - Sable 64-bit Physics Patch - Replaces Rapier, which is problematic because so do we
-- Vista pre-6.0.0
+- Vista pre-6.0.0, Vista pre-7.0.0 in 3.0.2+
 - FrameFrame
 - Scary Water
+- Skein
